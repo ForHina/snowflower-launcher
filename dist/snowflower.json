@@ -1,69 +1,69 @@
 {
- "version": "1.9.43",
+ "version": "1.9.45",
  "files": {
   "1.21.1": {
    "file": "../snowflower/Snowflower-1.21.1.jar",
-   "sha256": "083cac6dd50e505f10f2a0b87490b9ad1ec84cd64bb16656bf41e64efe414b62"
+   "sha256": "9a1837808b84b49d922fce5cb14bd85acb8819c4722c1d0ebf3cf36cf70f1eab"
   },
   "1.21.10": {
    "file": "../snowflower/Snowflower-1.21.10.jar",
-   "sha256": "5e3d7698992969d245ccb6886b861b5312ba8b89439f3fabf4acb2bc84692f93"
+   "sha256": "2d9950dbb5e140b7f8dc657ca7d74086b7be02e2f201ea4a841ab8cdeaef0a9e"
   },
   "1.21.11": {
    "file": "../snowflower/Snowflower-1.21.11.jar",
-   "sha256": "fb9b85ee3bc272ca7e4d7e8d4fe613ff9ae17eafcea34daf6a164eb3a65e4055"
+   "sha256": "f60131d106b67f955764b1f8963418010c3b337684ad7c0874700a8a4644281a"
   },
   "1.21.2": {
    "file": "../snowflower/Snowflower-1.21.2.jar",
-   "sha256": "6915d2ca70a9e801a9bbf0508ac83021e5130501dbaa9815dfef9a368534dbf4"
+   "sha256": "be0b805573b2fe1d8309f10fe96ff29109d94ce5163031f4220f740b2c5eeb96"
   },
   "1.21.3": {
    "file": "../snowflower/Snowflower-1.21.3.jar",
-   "sha256": "176c514a69e0ea91aebc6e2d0cc577e4236f99ac0b5f007e051b57f4dea8686c"
+   "sha256": "64bd219f81f396c81504ec1fec8eb41b7683c237938754faca7f9bdc3fc4faf0"
   },
   "1.21.4": {
    "file": "../snowflower/Snowflower-1.21.4.jar",
-   "sha256": "dcb3225740f0d21fdf52dcf60a9dc3ee5459939023796869c5450812b73cd1ed"
+   "sha256": "c5c4451d1bc98099da00d0dbbb75faaf983ba312bb4b4a0b2dcd0aaafdf11517"
   },
   "1.21.5": {
    "file": "../snowflower/Snowflower-1.21.5.jar",
-   "sha256": "c27ed2ae71d8fe1fcfb6c8620c2bd6dd158d3e3029b3785106db62f533dcb06c"
+   "sha256": "45ad3f69b15042fe12f7e36c2e357aff48ea3e89dd5fded17cd64822903c1ca4"
   },
   "1.21.6": {
    "file": "../snowflower/Snowflower-1.21.6.jar",
-   "sha256": "30aae6d48f42e2bb5f73e62c8b14f304033a58bab712129e51b36eb34febce33"
+   "sha256": "503a32c27f54b6f7181a3a3ba003f2771429e8d73300c76e632492a679783ccd"
   },
   "1.21.7": {
    "file": "../snowflower/Snowflower-1.21.7.jar",
-   "sha256": "b5467bd730a08c69c745882330718db55560041ca25fa589721b8970ac22a422"
+   "sha256": "c8d6f67c1609a59a11aec37b6d30d52150adff25a677958ca0507e36ee13e3c6"
   },
   "1.21.8": {
    "file": "../snowflower/Snowflower-1.21.8.jar",
-   "sha256": "f58a58a58441741a48286263e3352c74b1539661010ee52387709e4cd6a31e5d"
+   "sha256": "426c6bb657cbb8cbb664ac0f498d048da106f1fde7736078d82cc733ac94ca40"
   },
   "1.21.9": {
    "file": "../snowflower/Snowflower-1.21.9.jar",
-   "sha256": "eedb9c8d7369b4fa6b27b23252a5669a1d17f3737caf8082339cf9ffef1d4cea"
+   "sha256": "eb2fd9bb85457ff2963668f80ac261d08acbc809b6976e0ccd6c6871f417bd79"
   },
   "26.1": {
    "file": "../snowflower/Snowflower-26.1.jar",
-   "sha256": "368376b64e9de887b0e0e4c67b15a6b6ea6394ba20791214008e9300e887ee83"
+   "sha256": "4b9ec7d35303db2f5c9f4482e66888b7e5156409de47c3f02e3acb57a16fbb5e"
   },
   "26.1.1": {
    "file": "../snowflower/Snowflower-26.1.1.jar",
-   "sha256": "a8d598ee2512b86288b75f7c216bcbd9d74aa7ce7b1b73c2d7e60a9cbfad90d2"
+   "sha256": "d1f821778b64516e6ff2badaa9b9bf811160edd31ea5fd200629cd8774b35962"
   },
   "26.1.2": {
    "file": "../snowflower/Snowflower-26.1.2.jar",
-   "sha256": "d30196e36303bccdeab82d1ad514e02f547c8dc1f782ef730d8a46b72e7426c2"
+   "sha256": "268baa4688d75a9317f59448c046e37e261f20190bf29e6c5280330f6fd9d91d"
   },
   "26.2": {
    "file": "../snowflower/Snowflower-26.2.jar",
-   "sha256": "355cd578a3b2349a832714d214099938b8744f9c4e24401b1a21d7364a886178"
+   "sha256": "d988cc96389081e13a6221e7b37687f176fa77480e6ebf156220b7f299c5d42a"
   },
   "26.3": {
    "file": "../snowflower/Snowflower-26.3.jar",
-   "sha256": "63090f06c77cba9ac0c9e526494f87192064886b810cf6a85a2e5af6cf4d74e8"
+   "sha256": "5515d5307e4d4bb3e6c8a3d9c1f14b756f758c175476c3d8029f36244ee01520"
   }
  }
 }
